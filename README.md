@@ -12,6 +12,7 @@ This repository intentionally excludes bundled/system skills and runtime caches.
 - `dispatch-afk-task`
 - `email-marketing-bible`
 - `grill-me`
+- `grill-with-docs`
 - `hatch-pet`
 - `impeccable`
 - `improve-codebase-architecture`
@@ -35,3 +36,7 @@ Copy-Item .\Codex-Perso-Skills\* "$env:USERPROFILE\.codex\skills" -Recurse -Forc
 ```
 
 Do not commit `.env` files, API tokens, databases, generated exports, or private deployment details to this repository.
+
+## Attribution
+
+`grill-with-docs` is sourced from Matt Pocock's `mattpocock/skills` repository and is distributed under the MIT license. The upstream license is included at `grill-with-docs/LICENSE.upstream`.
