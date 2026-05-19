@@ -1,0 +1,4 @@
+﻿interface:
+  display_name: "Operate Wu Wei Mail API"
+  short_description: "Use Wu Wei Mail's production API as an agent tool."
+  default_prompt: "Use the Wu Wei Mail API to inspect and operate campaigns, leads, copy, status, and analytics."

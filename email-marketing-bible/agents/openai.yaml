@@ -1,0 +1,4 @@
+﻿interface:
+  display_name: "Email Marketing Bible"
+  short_description: "Email marketing strategy, flows, deliverability"
+  default_prompt: "Use $email-marketing-bible to audit my email marketing setup and identify the highest-impact fixes."

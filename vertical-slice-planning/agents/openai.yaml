@@ -1,0 +1,4 @@
+﻿interface:
+  display_name: "Vertical Slice Planning"
+  short_description: "Plan tracer-bullet slices before delivery"
+  default_prompt: "Use $vertical-slice-planning to turn this feature into vertical slices and a parallel delivery plan."

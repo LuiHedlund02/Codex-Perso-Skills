@@ -1,0 +1,4 @@
+﻿interface:
+  display_name: "Vertical Slice Delivery"
+  short_description: "Coordinate subagents through vertical slices"
+  default_prompt: "Use $vertical-slice-delivery to deliver this change through scouting, vertical slices, fresh review, and validation."

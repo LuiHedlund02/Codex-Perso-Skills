@@ -1,0 +1,4 @@
+﻿interface:
+  display_name: "Deep Research"
+  short_description: "Source-backed research decision briefs"
+  default_prompt: "Use $deep-research to investigate this deeply and return a source-backed decision brief."

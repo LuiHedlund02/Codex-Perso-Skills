@@ -1,0 +1,4 @@
+﻿interface:
+  display_name: "Debt Cartographer"
+  short_description: "Find evidence-backed technical debt hotspots"
+  default_prompt: "Use $debt-cartographer to find the highest-leverage technical debt in this repository."

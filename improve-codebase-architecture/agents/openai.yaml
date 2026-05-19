@@ -1,0 +1,4 @@
+﻿interface:
+  display_name: "Improve Codebase Architecture"
+  short_description: "Find deepening refactor opportunities"
+  default_prompt: "Use $improve-codebase-architecture to find architecture deepening opportunities and hand off the best candidate to vertical-slice planning."

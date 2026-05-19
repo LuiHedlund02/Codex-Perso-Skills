@@ -1,0 +1,4 @@
+﻿interface:
+  display_name: "Agent Capability Eval"
+  short_description: "Evaluate assistants via CLI gateway"
+  default_prompt: "Evaluate the assistant through the CLI gateway, separate runtime failures from product gaps, use subagents for category review, and produce a readiness and improvement plan."

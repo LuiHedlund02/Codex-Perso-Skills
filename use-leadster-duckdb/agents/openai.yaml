@@ -1,0 +1,4 @@
+﻿interface:
+  display_name: "Use Leadster DuckDB"
+  short_description: "Query Leadster DuckDB leads safely."
+  default_prompt: "Use $use-leadster-duckdb to search or inspect the local Leadster DuckDB leads database."

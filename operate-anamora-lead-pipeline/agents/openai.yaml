@@ -1,0 +1,4 @@
+﻿interface:
+  display_name: "Anamora Lead Pipeline"
+  short_description: "Operate the local lead export pipeline"
+  default_prompt: "Use $operate-anamora-lead-pipeline to run, inspect, enrich, and export leads from the local Anamora lead pipeline."

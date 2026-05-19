@@ -1,0 +1,4 @@
+﻿interface:
+  display_name: "System Coherence Audit"
+  short_description: "Audit whole-system coherence and test gaps"
+  default_prompt: "Use $system-coherence-audit to inspect this codebase, assess whole-system coherence, and propose simulated tests."

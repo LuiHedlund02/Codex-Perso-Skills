@@ -1,0 +1,14 @@
+.env
+.env.*
+*.log
+*.sqlite
+*.sqlite3
+*.duckdb
+*.db
+*.csv
+*.xlsx
+*.xls
+node_modules/
+__pycache__/
+.DS_Store
+Thumbs.db
